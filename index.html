@@ -103,6 +103,9 @@ nav a:hover{color:var(--orange)}
 .k .ph{aspect-ratio:4/3;position:relative;overflow:hidden;background:linear-gradient(135deg,#202024,#131315);cursor:pointer}
 .k .ph img{width:100%;height:100%;object-fit:cover;transition:.6s}
 .k:hover .ph img{transform:scale(1.06)}
+.k .ph{display:block}
+.k h3 a:hover{color:var(--orange)}
+.k a.enq{display:inline-block}
 .k .ph .soon{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#5d5d63;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase}
 .k .ph .soon svg{width:96px;stroke:var(--orange);opacity:.75}
 .tag{position:absolute;top:14px;left:14px;background:rgba(12,12,13,.85);padding:5px 12px;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;border-radius:20px;color:var(--orange);font-weight:700;backdrop-filter:blur(6px)}
@@ -415,7 +418,7 @@ const wa = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
 
 // 11 kiosk designs. Only the first has a real photo set so far; add more by setting `img`.
 const kiosks = [
- {n:"Sugarcane & Fresh Juice Kiosk",c:"fb",img:"images/cane-aura-1.jpg",real:true,d:"A wet-duty corner juice kiosk with two serving shutters, LED edge lighting and a branded, easy-wipe body. Delivered for Cane Aura.",p:"₹3–6 Lakh",t:"12 to 15 working days"},
+ {n:"Sugarcane & Fresh Juice Kiosk",c:"fb",img:"images/cane-aura-1.jpg",real:true,href:"kiosk-sugarcane-juice.html",d:"A wet-duty corner juice kiosk with two serving shutters, LED edge lighting and a branded, easy-wipe body. Delivered for Cane Aura.",p:"₹3–6 Lakh",t:"12 to 15 working days"},
  {n:"Chai & Tea Stall Kiosk",c:"fb",d:"A premium chai counter that organises India's highest-frequency beverage into a branded, hygienic, quickly deployable format.",p:"₹3–6 Lakh",t:"10 to 12 working days"},
  {n:"Momos & Street Food Kiosk",c:"fb",d:"A steam-and-fry street food counter that turns favourite snacks into a hygienic, compliant, franchise-ready format.",p:"₹3–6 Lakh",t:"12 to 15 working days"},
  {n:"Espresso Island Bar",c:"fb",d:"A 360° coffee bar engineered for mall atriums and high-footfall sites. Launch a café at a fraction of a store's capex.",p:"₹3–6 Lakh",t:"12 to 15 working days"},
@@ -431,13 +434,13 @@ const icon = '<svg viewBox="0 0 120 80" fill="none" stroke-width="1.6"><path d="
 const grid = document.getElementById('grid'), sel = document.getElementById('kioskSel');
 grid.innerHTML = kiosks.map((k,i)=>`
  <article class="k" data-c="${k.c}">
-  <div class="ph" ${k.real?`data-gal="1"`:''}>
+  <${k.href?`a href="${k.href}"`:'div'} class="ph">
    ${k.img?`<img src="${k.img}" alt="${k.n}" loading="lazy">`:`<div class="soon">${icon}<span>Photo coming soon</span></div>`}
    <span class="tag ${k.real?'real':''}">${k.real?'Delivered project':({fb:'F&B',retail:'Retail',modular:'Modular'})[k.c]}</span>
-  </div>
-  <div class="body"><h3>${k.n}</h3><p>${k.d}</p>
+  </${k.href?'a':'div'}>
+  <div class="body"><h3>${k.href?`<a href="${k.href}">${k.n}</a>`:k.n}</h3><p>${k.d}</p>
    <div class="meta"><b>${k.p}</b><span>${k.t}</span></div>
-   <button class="enq" data-kiosk="${k.n}">Enquire about this design</button></div>
+   ${k.href?`<a class="enq" href="${k.href}">View design details →</a>`:`<button class="enq" data-kiosk="${k.n}">Enquire about this design</button>`}</div>
  </article>`).join('');
 sel.innerHTML = '<option>Custom / Not sure yet</option>' + kiosks.map(k=>`<option>${k.n}</option>`).join('');
 

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sugarcane Juice Kiosk Design & Fabrication | AB InfraFab</title>
+<meta name="description" content="Corner sugarcane and fresh juice kiosk with roll-down shutters, LED edge lighting and branded panels. Designed and fabricated by AB InfraFab, Patna, Bihar.">
+<meta property="og:title" content="Sugarcane & Fresh Juice Kiosk | AB InfraFab">
+<meta property="og:description" content="A wet-duty corner juice kiosk with LED edge lighting, lockable shutters and full branding.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/cane-aura-1.jpg">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Can the sugarcane kiosk be customised to my brand?","acceptedAnswer":{"@type":"Answer","text":"Yes. Size, colours, fascia material, lighting and printed panels are all adapted to your brand and site."}},
+{"@type":"Question","name":"Where does the juice machine go?","acceptedAnswer":{"@type":"Answer","text":"The counter layout is planned around your machine's dimensions, with power points and a drain or waste-collection provision decided at the drawing stage."}},
+{"@type":"Question","name":"Is the kiosk lockable overnight?","acceptedAnswer":{"@type":"Answer","text":"Yes. Roll-down shutters close each serving side, so stock and equipment can be secured when you are not trading."}},
+{"@type":"Question","name":"Can it be moved or relocated?","acceptedAnswer":{"@type":"Answer","text":"The kiosk is fabricated as a single unit that can be transported and placed on site. Tell us if you expect to relocate it so we can plan for it."}}]}
+</script>
+<style>
+:root{--bg:#0c0c0d;--bg2:#141416;--card:#1a1a1d;--line:#2a2a2e;--text:#f3f1ee;--muted:#a3a1a0;--orange:#f58220;--orange2:#ff9a3c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Montserrat',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,92%);margin:0 auto}
+.serif{font-family:'Playfair Display',serif;font-style:italic;font-weight:500}
+.eyebrow{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--orange);font-weight:600;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--orange)}
+h1,h2,h3{line-height:1.12;font-weight:700;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,3.2vw,2.5rem);margin:14px 0 14px}
+.lead{color:var(--muted);max-width:660px}
+section{padding:84px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:2px;font-weight:600;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--orange);cursor:pointer;transition:.25s;font-family:inherit}
+.btn.primary{background:var(--orange);color:#111}
+.btn.primary:hover{background:var(--orange2);transform:translateY(-2px);box-shadow:0 10px 30px rgba(245,130,32,.25)}
+.btn.ghost{background:transparent;color:var(--text);border-color:#ffffff40}
+.btn.ghost:hover{border-color:var(--orange);color:var(--orange)}
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(12,12,13,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.04em}
+.logo{width:48px;height:48px;border-radius:50%;background:url(images/logo.jpg) center/118% auto no-repeat;box-shadow:0 0 0 1px #ffffff22}
+.brand b{color:var(--orange)}
+.brand small{display:block;font-size:.55rem;letter-spacing:.3em;color:var(--muted);font-weight:500}
+nav ul{display:flex;gap:28px;list-style:none;align-items:center}
+nav a{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#ddd;transition:.2s}
+nav a:hover{color:var(--orange)}
+nav .btn{padding:11px 20px;font-size:.7rem;color:#111}
+.crumbs{padding:110px 0 0;font-size:.74rem;color:var(--muted);letter-spacing:.06em}
+.crumbs a:hover{color:var(--orange)}
+.top{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:start;padding:28px 0 70px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.gal img{width:100%;object-fit:cover;border-radius:3px;cursor:zoom-in;transition:.3s}
+.gal img:hover{filter:brightness(1.15)}
+.gal img:first-child{grid-column:span 4;aspect-ratio:4/3}
+.gal img:nth-child(n+2){aspect-ratio:1}
+.cat{display:inline-block;margin-bottom:16px;border:1px solid var(--orange);color:var(--orange);padding:5px 14px;border-radius:20px;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+.top h1{font-size:clamp(2rem,4.4vw,3.2rem);margin-bottom:16px}
+.top p.lead{margin-bottom:26px}
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:28px}
+.spec div{background:var(--card);padding:16px 18px}
+.spec span{display:block;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.spec b{font-size:.95rem}
+.spec b.o{color:var(--orange)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.alt{background:var(--bg2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.two p{color:var(--muted);margin-bottom:16px}
+.two p b{color:var(--text)}
+.feat{list-style:none;display:grid;gap:0;margin-top:6px}
+.feat li{padding:16px 0 16px 22px;border-bottom:1px solid var(--line);position:relative;font-size:.92rem}
+.feat li::before{content:"";position:absolute;left:0;top:25px;width:8px;height:8px;background:var(--orange);border-radius:50%}
+.feat li b{display:block;margin-bottom:2px}
+.feat li span{color:var(--muted);font-size:.86rem}
+.opts{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:36px}
+.opt{background:var(--card);border:1px solid var(--line);padding:26px 22px;border-radius:3px;transition:.3s}
+.opt:hover{border-color:var(--orange);transform:translateY(-4px)}
+.opt h3{font-size:1rem;margin-bottom:8px}
+.opt p{font-size:.85rem;color:var(--muted)}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--orange);font-size:1.4rem;line-height:1;transition:.3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:12px;font-size:.92rem;max-width:640px}
+.banner{text-align:center;background:linear-gradient(135deg,#1c1209,#0c0c0d 60%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.banner h2{font-size:clamp(1.9rem,4vw,3rem)}
+.banner .lead{margin:0 auto 30px}
+.banner .cta{justify-content:center}
+.rel{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px}
+.rel a{background:var(--card);border:1px solid var(--line);padding:26px;border-radius:3px;transition:.3s;display:block}
+.rel a:hover{border-color:var(--orange);transform:translateY(-4px)}
+.rel h3{font-size:1.02rem;margin-bottom:8px}.rel p{font-size:.84rem;color:var(--muted)}.rel b{display:block;margin-top:14px;color:var(--orange);font-size:.9rem}
+footer{border-top:1px solid var(--line);padding:40px 0 26px;background:#080809}
+.fgrid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;align-items:center}
+.fgrid ul{list-style:none;display:flex;gap:24px;flex-wrap:wrap}
+.fgrid a:not(.brand){font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.fgrid a:hover{color:var(--orange)}
+.copy{margin-top:26px;color:#6c6a69;font-size:.75rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:.25s}
+.wa:hover{transform:scale(1.1)}.wa svg{width:30px;fill:#fff}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:100;display:none;align-items:center;justify-content:center;padding:30px}
+.lb.on{display:flex}.lb img{max-height:90vh;max-width:92vw;border-radius:3px}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer;padding:16px}
+.lb .x{top:10px;right:16px}.lb .p{left:10px}.lb .nx{right:10px}
+@media(max-width:980px){.top,.two{grid-template-columns:1fr;gap:40px}.opts{grid-template-columns:1fr 1fr}.rel{grid-template-columns:1fr}}
+@media(max-width:700px){section{padding:62px 0}nav ul li:not(:last-child){display:none}.opts{grid-template-columns:1fr}.spec{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="brand"><span class="logo" role="img" aria-label="AB InfraFab logo"></span><span>AB <b>INFRAFAB</b><small>ENGINEERING · DETAILING · FABRICATION</small></span></a>
+    <nav><ul>
+      <li><a href="index.html#kiosks">All Kiosks</a></li>
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="index.html#contact" class="btn primary">Get a Quote</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap crumbs"><a href="index.html">Home</a> / <a href="index.html#kiosks">Kiosk Collection</a> / Sugarcane &amp; Fresh Juice Kiosk</div>
+
+<div class="wrap top">
+  <div class="gal" id="gal">
+    <img src="images/cane-aura-1.jpg" alt="Sugarcane juice kiosk at night with LED edge lighting">
+    <img src="images/cane-aura-2.jpg" alt="Corner view with two serving shutters" loading="lazy">
+    <img src="images/cane-aura-3.jpg" alt="Front view with backlit brand sign" loading="lazy">
+    <img src="images/cane-aura-4.jpg" alt="Daytime view with branded graphic panel" loading="lazy">
+    <img src="images/cane-aura-5.jpg" alt="Rounded white fibre body and timber-slat fascia" loading="lazy">
+  </div>
+  <div>
+    <span class="cat">Food &amp; Beverage</span>
+    <h1>Sugarcane &amp; Fresh Juice Kiosk</h1>
+    <p class="lead">A wet-duty corner juice kiosk with two serving sides, lockable shutters, a timber-look fascia and LED edge lighting that makes it the brightest unit on the street after dark.</p>
+    <div class="spec">
+      <div><span>Footprint</span><b>10 ft × 8 ft (80 sq ft)</b></div>
+      <div><span>Build time</span><b>12 to 15 working days</b></div>
+      <div><span>Installation</span><b>Placed &amp; set up in 1 day</b></div>
+      <div><span>Investment band</span><b class="o">₹3–6 Lakh</b></div>
+      <div><span>Design type</span><b>Corner, 2 serving sides</b></div>
+      <div><span>Category</span><b>Food &amp; Beverage</b></div>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="index.html#contact">Get a Custom Quote</a>
+      <a class="btn ghost" id="waTop" href="#" target="_blank" rel="noopener">WhatsApp This Design</a>
+    </div>
+  </div>
+</div>
+
+<section class="alt">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow">Why this format</div>
+      <h2>Fresh, fast, <span class="serif" style="color:var(--orange)">visible.</span></h2>
+      <p>Sugarcane juice is a high-frequency, impulse purchase. It sells on sight, on speed and on trust. A kiosk for it has to show the product, serve quickly from more than one side and look clean enough that customers are happy to stand next to it.</p>
+      <p><b>Corner layout:</b> Two serving counters mean two queues, so the unit handles more customers at peak hours and is visible from two approach directions.</p>
+      <p><b>Night trading:</b> Evenings are the best selling hours for cane juice. Continuous LED edge lighting and backlit brand discs keep the unit bright and easy to spot.</p>
+      <p>The kiosk shown on this page was fabricated for <b>Cane Aura</b>, with their branded artwork printed across the front panels.</p>
+    </div>
+    <ul class="feat">
+      <li><b>Two serving counters</b><span>Projecting counters on both faces for fast, parallel service.</span></li>
+      <li><b>Roll-down shutters</b><span>Lockable closure for each serving opening, so stock and equipment stay secure overnight.</span></li>
+      <li><b>Rounded one-piece body</b><span>Smooth, gloss white body with few joints, easy to wipe down and keep clean.</span></li>
+      <li><b>Timber-look fascia</b><span>Slatted warm-tone band that adds a premium, natural look above the counter.</span></li>
+      <li><b>LED edge and brand lighting</b><span>Continuous strip lighting along the edges plus backlit round brand signs.</span></li>
+      <li><b>Full-colour branded panels</b><span>Printed artwork on the lower panels, so the kiosk advertises the product from a distance.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Configure it</div>
+    <h2>Built around <span class="serif" style="color:var(--orange)">your machine and menu.</span></h2>
+    <p class="lead">Size, colours, branding and layout are set per brand. These are common options we plan at the drawing stage.</p>
+    <div class="opts">
+      <div class="opt"><h3>Machine &amp; counter layout</h3><p>Counter and power points planned around your cane crusher and juicer dimensions.</p></div>
+      <div class="opt"><h3>Storage &amp; chilling</h3><p>Space for refrigeration, ice, cups and ingredient storage, sized to your menu.</p></div>
+      <div class="opt"><h3>Waste &amp; wash provision</h3><p>Drain or waste-collection provision and a washable work surface, decided with you.</p></div>
+      <div class="opt"><h3>Brand &amp; colourway</h3><p>Your logo, artwork, signage shape and fascia material, matched to your brand.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow">FAQ</div>
+      <h2>Good questions.</h2>
+      <p>More questions? Message us and we'll reply within one working day.</p>
+    </div>
+    <div>
+      <details open><summary>Can the sugarcane kiosk be customised to my brand?</summary><p>Yes. Size, colours, fascia material, lighting and printed panels are all adapted to your brand and site.</p></details>
+      <details><summary>Where does the juice machine go?</summary><p>The counter layout is planned around your machine's dimensions, with power points and a drain or waste-collection provision decided at the drawing stage.</p></details>
+      <details><summary>Is the kiosk lockable overnight?</summary><p>Yes. Roll-down shutters close each serving side, so stock and equipment can be secured when you are not trading.</p></details>
+      <details><summary>Can it be moved or relocated?</summary><p>The kiosk is fabricated as a single unit that can be transported and placed on site. Tell us if you expect to relocate it so we can plan for it.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="banner">
+  <div class="wrap">
+    <div class="eyebrow" style="justify-content:center">Ready to start?</div>
+    <h2>Fresh juice. <span class="serif" style="color:var(--orange)">Every evening.</span></h2>
+    <p class="lead">Share your site and requirement and we'll reply within one working day with a spec-and-budget conversation. No obligation.</p>
+    <div class="cta">
+      <a class="btn primary" href="index.html#contact">Get a Custom Quote</a>
+      <a class="btn ghost" id="waBan" href="#" target="_blank" rel="noopener">WhatsApp Us This Design</a>
+      <a class="btn ghost" href="tel:+919279175188">Call +91 92791 75188</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Explore more</div>
+    <h2>Related kiosk designs</h2>
+    <div class="rel">
+      <a href="index.html#kiosks"><h3>Chai &amp; Tea Stall Kiosk</h3><p>A premium chai counter in a branded, hygienic, quickly deployable format.</p><b>₹3–6 Lakh</b></a>
+      <a href="index.html#kiosks"><h3>Stainless Steel F&amp;B Kiosk</h3><p>An all-SS 304 workhorse for hygiene-critical, high-duty food service.</p><b>₹3–6 Lakh</b></a>
+      <a href="index.html#kiosks"><h3>Outdoor &amp; Container Kiosk</h3><p>A weather-sealed container-format kiosk for high-street and outdoor venues.</p><b>₹6–12 Lakh</b></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <a href="index.html" class="brand"><span class="logo"></span><span>AB <b>INFRAFAB</b></span></a>
+      <ul><li><a href="index.html">Home</a></li><li><a href="index.html#kiosks">Kiosks</a></li><li><a href="index.html#services">Services</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+    </div>
+    <div class="copy"><span>© 2026 AB InfraFab · abinfrafab@gmail.com · +91 92791 75188</span><span>Patna, Bihar</span></div>
+  </div>
+</footer>
+
+<a class="wa" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11 19.9L3 29l6.3-1.9A13 13 0 1 0 16 3zm0 2.4a10.6 10.6 0 1 1-5.6 19.6l-.4-.2-3.7 1.1 1.1-3.6-.3-.4A10.6 10.6 0 0 1 16 5.4zm-3.8 5.3c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.8c.2.3 2.6 4.1 6.4 5.6 3.1 1.2 3.7.9 4.4.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5l-2.3-1.1c-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.4-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.4 0-.5.1-.7l.5-.6c.2-.2.2-.4.4-.6.1-.2.1-.4 0-.6l-1-2.500c-.3-.6-.5-.5-.8-.5z"/></svg></a>
+
+<div class="lb" id="lb"><button class="x" aria-label="Close">×</button><button class="p" aria-label="Previous">‹</button><img id="lbi" alt=""><button class="nx" aria-label="Next">›</button></div>
+
+<script>
+const url = "https://wa.me/919279175188?text=" + encodeURIComponent("Hello AB InfraFab, I'm interested in the Sugarcane & Fresh Juice Kiosk design. Please share a quote.");
+["waTop","waBan","waFloat"].forEach(id=>document.getElementById(id).href=url);
+const imgs=[...document.querySelectorAll('#gal img')].map(i=>i.src); let cur=0;
+const lb=document.getElementById('lb'), lbi=document.getElementById('lbi');
+const show=i=>{cur=(i+imgs.length)%imgs.length;lbi.src=imgs[cur];lb.classList.add('on')};
+document.getElementById('gal').addEventListener('click',e=>{if(e.target.tagName==='IMG')show([...e.currentTarget.children].indexOf(e.target))});
+lb.querySelector('.x').onclick=()=>lb.classList.remove('on');
+lb.querySelector('.p').onclick=()=>show(cur-1); lb.querySelector('.nx').onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('on')});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+</script>
+</body>
+</html>
